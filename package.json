@@ -1,0 +1,12 @@
+{
+  "name": "planetas-favoritos",
+  "version": "1.0.0",
+  "description": "Aplicación sencilla en Node.js para mostrar planetas favoritos.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "author": "Usuario",
+  "license": "MIT"
+}
